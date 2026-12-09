@@ -195,6 +195,26 @@ pageId: nis2
   </div>
 </section>
 
+<section class="section band-soft" id="resurse">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow">{{ np.eyebrow }}</span>
+      <h2>{{ np.resTitle }}</h2>
+      <p class="sub">{{ np.resLead }}</p>
+    </div>
+    <div class="grid-3 nis2-resources">
+      {% for r in np.resources %}
+      <a class="res-card reveal" href="{{ r.url if lang == 'ro' else '/en' + r.url }}">
+        <span class="res-tag">{{ r.tag }}</span>
+        <b class="res-title">{{ r.t }}</b>
+        <p class="res-desc">{{ r.d }}</p>
+        <span class="res-more">{{ np.resMore }} {{ icon("arrow") }}</span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
 <section class="section band-dark contact" id="contact-nis2">
   <div class="contact-bg" style="background-image:url('/assets/img/photos/datacenter.jpg')"></div>
   <div class="contact-veil"></div>

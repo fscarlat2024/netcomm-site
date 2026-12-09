@@ -1126,6 +1126,59 @@
           "d": "Backup automat, imutabil, cu o copie în cloud și recuperare testată.",
           "when": "Pentru backup și disaster recovery conforme NIS2."
         }
+      ],
+      "resTitle": "Ghiduri și resurse NIS2",
+      "resLead": "Articole practice care vă duc de la primul pas până la o infrastructură conformă NIS2 — scrise de echipa NCS.",
+      "resMore": "Citiți ghidul",
+      "resources": [
+        {
+          "tag": "De unde începeți",
+          "t": "NIS2 pe înțelesul firmelor mici",
+          "d": "Primii pași concreți către conformitate, fără jargon.",
+          "url": "/blog/nis2-firme-mici-de-unde-incepi/"
+        },
+        {
+          "tag": "Domeniu de aplicare",
+          "t": "Sunt o companie medie — intru sub NIS2?",
+          "d": "Cum verificați dacă firma dumneavoastră e vizată de directivă.",
+          "url": "/blog/companie-medie-am-nevoie-de-nis2/"
+        },
+        {
+          "tag": "NIS2 vs GDPR",
+          "t": "NIS2 e la fel ca GDPR sau mă ajută de fapt?",
+          "d": "Diferențele care contează și ce înseamnă pentru conformitate.",
+          "url": "/blog/nis2-vs-gdpr-diferente/"
+        },
+        {
+          "tag": "Arhitectură",
+          "t": "Infrastructură NIS2 completă, de la firewall la triaj AI",
+          "d": "Cum arată o arhitectură care acoperă măsurile Art. 21.",
+          "url": "/blog/infrastructura-nis2-detectie-triaj-ai/"
+        },
+        {
+          "tag": "Continuitate",
+          "t": "Backup imutabil anti-ransomware",
+          "d": "Singura copie care supraviețuiește unui atac — cerință de continuitate NIS2.",
+          "url": "/blog/backup-imutabil-ransomware/"
+        },
+        {
+          "tag": "Segmentare",
+          "t": "Segmentarea rețelei pe FortiGate",
+          "d": "VLAN-uri și politici de la zero pentru izolarea atacurilor.",
+          "url": "/blog/segmentare-fortigate-vlan-politici/"
+        },
+        {
+          "tag": "Acces",
+          "t": "MFA: autentificarea care blochează majoritatea atacurilor",
+          "d": "De ce multi-factor e prima măsură pe care o cere NIS2.",
+          "url": "/blog/ce-este-mfa-autentificare-multi-factor/"
+        },
+        {
+          "tag": "Endpoint",
+          "t": "Regulile ASR în Microsoft Defender",
+          "d": "Cum reduceți suprafața de atac pe stațiile de lucru.",
+          "url": "/blog/reguli-asr-microsoft-defender/"
+        }
       ]
     },
     "en": {
@@ -1312,6 +1365,59 @@
           "name": "Veeam + Wasabi",
           "d": "Automated, immutable backup with a cloud copy and tested recovery.",
           "when": "For NIS2-compliant backup and disaster recovery."
+        }
+      ],
+      "resTitle": "NIS2 guides & resources",
+      "resLead": "Practical articles that take you from the first step to a NIS2-compliant infrastructure — written by the NCS team.",
+      "resMore": "Read the guide",
+      "resources": [
+        {
+          "tag": "Where to start",
+          "t": "NIS2 made simple for small companies",
+          "d": "The first concrete steps to compliance, without the jargon.",
+          "url": "/blog/nis2-firme-mici-de-unde-incepi/"
+        },
+        {
+          "tag": "Scope",
+          "t": "I'm a mid-sized company — am I in scope for NIS2?",
+          "d": "How to check whether the directive applies to your firm.",
+          "url": "/blog/companie-medie-am-nevoie-de-nis2/"
+        },
+        {
+          "tag": "NIS2 vs GDPR",
+          "t": "Is NIS2 the same as GDPR, or does it actually help?",
+          "d": "The differences that matter for your compliance.",
+          "url": "/blog/nis2-vs-gdpr-diferente/"
+        },
+        {
+          "tag": "Architecture",
+          "t": "Complete NIS2 infrastructure, from firewall to AI triage",
+          "d": "What an architecture covering the Art. 21 measures looks like.",
+          "url": "/blog/infrastructura-nis2-detectie-triaj-ai/"
+        },
+        {
+          "tag": "Continuity",
+          "t": "Immutable backup against ransomware",
+          "d": "The only copy that survives an attack — a NIS2 continuity requirement.",
+          "url": "/blog/backup-imutabil-ransomware/"
+        },
+        {
+          "tag": "Segmentation",
+          "t": "Network segmentation on FortiGate",
+          "d": "VLANs and policies from scratch to contain attacks.",
+          "url": "/blog/segmentare-fortigate-vlan-politici/"
+        },
+        {
+          "tag": "Access",
+          "t": "MFA: the control that blocks most attacks",
+          "d": "Why multi-factor is the first measure NIS2 asks for.",
+          "url": "/blog/ce-este-mfa-autentificare-multi-factor/"
+        },
+        {
+          "tag": "Endpoint",
+          "t": "ASR rules in Microsoft Defender",
+          "d": "How to reduce the attack surface on workstations.",
+          "url": "/blog/reguli-asr-microsoft-defender/"
         }
       ]
     }
