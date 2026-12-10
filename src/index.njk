@@ -104,7 +104,11 @@ layout: base.njk
         </li>
         {% endfor %}
       </ul>
-      <a href="{{ home }}#contact" class="btn btn-cyan">{{ c.heroCta }} {{ icon("arrow") }}</a>
+      <div class="hero-cta">
+        <a href="{{ home }}#contact" class="btn btn-cyan">{{ c.heroCta }} {{ icon("arrow") }}</a>
+        <a href="{{ '/servicii/cybersecurity/' if lang == 'ro' else '/en/servicii/cybersecurity/' }}" class="btn btn-ghost">{{ 'Servicii de cybersecurity' if lang == 'ro' else 'Cybersecurity services' }} {{ icon("arrow") }}</a>
+        <a href="{{ '/servicii/backup/' if lang == 'ro' else '/en/servicii/backup/' }}" class="btn btn-ghost">{{ 'Soluții de backup' if lang == 'ro' else 'Backup solutions' }} {{ icon("arrow") }}</a>
+      </div>
     </div>
   </div>
 </section>
