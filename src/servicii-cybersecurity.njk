@@ -1,0 +1,13 @@
+---
+pagination:
+  data: languages
+  size: 1
+  alias: lang
+permalink: "{{ '/servicii/cybersecurity/index.html' if lang == 'ro' else '/en/servicii/cybersecurity/index.html' }}"
+layout: base.njk
+pageId: service
+serviceKey: cybersecurity
+serviceHrefRo: "/servicii/cybersecurity/"
+serviceHrefEn: "/en/servicii/cybersecurity/"
+---
+{% include "service-page.njk" %}

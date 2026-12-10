@@ -1,0 +1,13 @@
+---
+pagination:
+  data: languages
+  size: 1
+  alias: lang
+permalink: "{{ '/servicii/backup/index.html' if lang == 'ro' else '/en/servicii/backup/index.html' }}"
+layout: base.njk
+pageId: service
+serviceKey: backup
+serviceHrefRo: "/servicii/backup/"
+serviceHrefEn: "/en/servicii/backup/"
+---
+{% include "service-page.njk" %}

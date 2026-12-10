@@ -157,7 +157,8 @@
         <a href="{{ home }}#servicii">{{ t.nav_services }}</a>
         <a href="{{ '/servicii/microsoft-365/' if lang == 'ro' else '/en/servicii/microsoft-365/' }}">Microsoft 365</a>
         <a href="{{ '/servicii/externalizare-it/' if lang == 'ro' else '/en/servicii/externalizare-it/' }}" class="hide-md">{{ 'Externalizare IT' if lang == 'ro' else 'IT Outsourcing' }}</a>
-        <a href="{{ home }}#securitate" class="hide-md">{{ t.nav_security }}</a>
+        <a href="{{ '/servicii/cybersecurity/' if lang == 'ro' else '/en/servicii/cybersecurity/' }}" class="hide-md">{{ t.nav_security }}</a>
+        <a href="{{ '/servicii/backup/' if lang == 'ro' else '/en/servicii/backup/' }}" class="hide-md">Backup</a>
         <a href="{{ '/nis2/' if lang == 'ro' else '/en/nis2/' }}" class="nav-nis2">NIS2</a>
         <a href="{{ home }}#abonamente">{{ t.nav_pricing }}</a>
         <a href="{{ home }}#de-ce" class="hide-md">{{ t.nav_why }}</a>

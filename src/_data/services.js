@@ -204,5 +204,223 @@ module.exports = {
       closingText: "We'll give you an assessment and a licensing and migration proposal. The first consultation is free.",
       closingCta: "Request a quote"
     }
+  },
+
+  cybersecurity: {
+    ro: {
+      metaTitle: "Cybersecurity și Securitate IT pentru Companii – NCS",
+      metaDesc: "Servicii cybersecurity pentru companii: protecție endpoint EDR, firewall Fortinet, audit de securitate și monitorizare. Partener Fortinet și Bitdefender.",
+      eyebrow: "Securitate cibernetică gestionată",
+      h1: "Servicii de cybersecurity pentru companii",
+      lead: "Un singur atac de ransomware sau o breșă de email vă poate opri afacerea zile întregi. NCS securizează toate straturile — endpoint, rețea, email și identitate — cu tehnologii enterprise Fortinet, Microsoft și Bitdefender și monitorizare continuă.",
+      ctaPrimary: "Solicitați o evaluare",
+      ctaGhost: "Discutați cu un specialist",
+      introTitle: "Ce înseamnă cybersecurity cu NCS",
+      introText: "Securitatea cibernetică nu e un produs pe care îl cumperi o dată, ci un proces continuu. Acoperim toate căile prin care intră atacatorii — stații, servere, rețea, email și conturi — cu protecție pe straturi, monitorizare și răspuns la incidente, aliniate la cerințele NIS2.",
+      includesTitle: "Ce acoperim",
+      includesLead: "Protecție pe fiecare strat prin care o firmă poate fi atacată.",
+      includes: [
+        { ic: "shield", t: "Protecție endpoint & EDR", d: "EDR pe stații și servere (Bitdefender, Microsoft Defender) care detectează și oprește atacuri în timp real, nu doar viruși cunoscuți." },
+        { ic: "network", t: "Firewall & securitate rețea", d: "Firewall Fortinet, segmentare și filtrare de trafic, ca o breșă pe un dispozitiv să nu se extindă în toată rețeaua." },
+        { ic: "mail", t: "Securitate email & anti-phishing", d: "Protecție Microsoft 365 și Defender împotriva phishing-ului, principala poartă de intrare a atacatorilor." },
+        { ic: "eye", t: "Monitorizare & răspuns la incidente", d: "Urmărim continuu evenimentele de securitate și răspundem la incidente, fără să aveți nevoie de un SOC propriu." },
+        { ic: "security", t: "Audit & management vulnerabilități", d: "Scanări periodice, hardening și prioritizarea vulnerabilităților, ca să închideți găurile înainte să le găsească atacatorii." },
+        { ic: "key", t: "MFA & control acces", d: "Autentificare multi-factor, politici de acces și privilegii minime, ca o parolă compromisă să nu însemne acces în sistem." }
+      ],
+      processTitle: "Cum lucrăm",
+      processLead: "De la evaluarea riscului la protecție continuă.",
+      process: [
+        { t: "1. Audit de securitate", d: "Evaluăm postura actuală: endpointuri, rețea, identități, email și backup. Aflăm exact unde sunteți expuși." },
+        { t: "2. Plan & implementare", d: "Prioritizăm riscurile și implementăm măsurile — EDR, firewall, MFA, hardening — pe straturi, de la cele mai critice." },
+        { t: "3. Monitorizare", d: "Urmărim continuu alertele de securitate și starea protecției, cu rapoarte clare și alerte proactive." },
+        { t: "4. Răspuns & îmbunătățire", d: "Când apare un incident, răspundem rapid după un plan; apoi ajustăm măsurile ca să nu se repete." }
+      ],
+      slaTitle: "Timpi de răspuns la incidente (SLA)",
+      sla: [
+        { t: "15 minute", d: "pentru incidente critice de securitate" },
+        { t: "2 ore", d: "pentru alerte cu prioritate înaltă" },
+        { t: "8 ore", d: "pentru solicitări standard" }
+      ],
+      whyTitle: "De ce NCS pentru cybersecurity",
+      why: [
+        { t: "Parteneri de top", d: "Fortinet, Microsoft și Bitdefender — tehnologii enterprise, nu soluții improvizate." },
+        { t: "Fără SOC propriu", d: "Monitorizare și expertiză de securitate ca serviciu, fără costul unei echipe interne dedicate." },
+        { t: "Aliniat NIS2", d: "Măsurile acoperă cerințele NIS2 Art. 21 și sunt utile direct la audit și conformitate." },
+        { t: "Protecție pe straturi", d: "Securizăm endpoint, rețea, email și identitate — toate căile de atac, nu un singur punct." }
+      ],
+      faqTitle: "Întrebări frecvente",
+      faq: [
+        { q: "Cât costă serviciile de cybersecurity?", a: "Depinde de numărul de utilizatori și dispozitive și de nivelul de protecție dorit. După un audit inițial primiți un plan clar, cu cost fix lunar. Prima evaluare este gratuită." },
+        { q: "Care e diferența dintre antivirus și EDR?", a: "Antivirusul clasic recunoaște fișiere malițioase cunoscute. EDR (Endpoint Detection & Response) urmărește comportamentul și oprește și atacuri noi, necunoscute, inclusiv ransomware și tehnici fără fișier. Pentru o firmă, EDR nu mai e opțional." },
+        { q: "Avem nevoie de un SOC propriu?", a: "Nu neapărat. Un SOC intern cu monitorizare 24/7 e scump și greu de menținut. Oferim monitorizarea și răspunsul la incidente ca serviciu, la un cost mult mai mic decât o echipă proprie." },
+        { q: "Cum ne protejăm de ransomware?", a: "Pe mai multe straturi: EDR pe endpointuri, segmentare de rețea, securizarea email-ului, MFA și — esențial — backup imutabil pe care atacatorul nu-l poate șterge. Niciun strat singur nu e suficient." },
+        { q: "Faceți audit de securitate și teste de penetrare?", a: "Da. Facem audituri de securitate și scanări de vulnerabilități periodice, cu raport și plan de remediere prioritizat. Testarea de penetrare o oferim ca serviciu separat, la cerere." }
+      ],
+      closingTitle: "Securizați-vă afacerea înainte să fie prea târziu",
+      closingText: "Vă facem un audit de securitate și o propunere clară, cu cost fix. Prima evaluare este gratuită.",
+      closingCta: "Solicitați o evaluare"
+    },
+    en: {
+      metaTitle: "Cybersecurity & IT Security for Companies – NCS",
+      metaDesc: "Cybersecurity services for companies: endpoint protection (EDR), Fortinet firewall, security audits and monitoring. Fortinet and Bitdefender partner.",
+      eyebrow: "Managed cybersecurity",
+      h1: "Cybersecurity services for companies",
+      lead: "A single ransomware attack or email breach can stop your business for days. NCS secures every layer — endpoint, network, email and identity — with enterprise technology from Fortinet, Microsoft and Bitdefender, and continuous monitoring.",
+      ctaPrimary: "Request an assessment",
+      ctaGhost: "Talk to a specialist",
+      introTitle: "What cybersecurity with NCS means",
+      introText: "Cybersecurity isn't a product you buy once, it's a continuous process. We cover every path attackers use — workstations, servers, network, email and accounts — with layered protection, monitoring and incident response, aligned with NIS2 requirements.",
+      includesTitle: "What we cover",
+      includesLead: "Protection on every layer a company can be attacked through.",
+      includes: [
+        { ic: "shield", t: "Endpoint protection & EDR", d: "EDR on workstations and servers (Bitdefender, Microsoft Defender) that detects and stops attacks in real time, not just known viruses." },
+        { ic: "network", t: "Firewall & network security", d: "Fortinet firewall, segmentation and traffic filtering, so a breach on one device doesn't spread across the whole network." },
+        { ic: "mail", t: "Email security & anti-phishing", d: "Microsoft 365 and Defender protection against phishing, the main entry point for attackers." },
+        { ic: "eye", t: "Monitoring & incident response", d: "We continuously watch security events and respond to incidents, without you needing a SOC of your own." },
+        { ic: "security", t: "Audit & vulnerability management", d: "Periodic scans, hardening and vulnerability prioritization, so you close the gaps before attackers find them." },
+        { ic: "key", t: "MFA & access control", d: "Multi-factor authentication, access policies and least privilege, so a compromised password doesn't mean access to your systems." }
+      ],
+      processTitle: "How we work",
+      processLead: "From risk assessment to continuous protection.",
+      process: [
+        { t: "1. Security audit", d: "We assess your current posture: endpoints, network, identities, email and backup. We find exactly where you're exposed." },
+        { t: "2. Plan & implementation", d: "We prioritize risks and implement the measures — EDR, firewall, MFA, hardening — layer by layer, starting with the most critical." },
+        { t: "3. Monitoring", d: "We continuously watch security alerts and the state of your protection, with clear reports and proactive alerts." },
+        { t: "4. Response & improvement", d: "When an incident happens we respond fast to a plan, then adjust the measures so it doesn't repeat." }
+      ],
+      slaTitle: "Incident response times (SLA)",
+      sla: [
+        { t: "15 minutes", d: "for critical security incidents" },
+        { t: "2 hours", d: "for high-priority alerts" },
+        { t: "8 hours", d: "for standard requests" }
+      ],
+      whyTitle: "Why NCS for cybersecurity",
+      why: [
+        { t: "Top-tier partners", d: "Fortinet, Microsoft and Bitdefender — enterprise technology, not improvised solutions." },
+        { t: "No SOC of your own", d: "Monitoring and security expertise as a service, without the cost of a dedicated in-house team." },
+        { t: "NIS2-aligned", d: "The measures cover NIS2 Article 21 requirements and are directly useful at audit and for compliance." },
+        { t: "Layered protection", d: "We secure endpoint, network, email and identity — every attack path, not a single point." }
+      ],
+      faqTitle: "Frequently asked questions",
+      faq: [
+        { q: "How much do cybersecurity services cost?", a: "It depends on the number of users and devices and the level of protection you want. After an initial audit you get a clear plan with a fixed monthly cost. The first assessment is free." },
+        { q: "What's the difference between antivirus and EDR?", a: "Classic antivirus recognizes known malicious files. EDR (Endpoint Detection & Response) watches behavior and stops new, unknown attacks too, including ransomware and fileless techniques. For a company, EDR is no longer optional." },
+        { q: "Do we need a SOC of our own?", a: "Not necessarily. An in-house SOC with 24/7 monitoring is expensive and hard to maintain. We provide monitoring and incident response as a service, at a far lower cost than your own team." },
+        { q: "How do we protect against ransomware?", a: "On several layers: endpoint EDR, network segmentation, email security, MFA and — crucially — immutable backup the attacker can't delete. No single layer is enough." },
+        { q: "Do you do security audits and penetration tests?", a: "Yes. We run periodic security audits and vulnerability scans, with a report and a prioritized remediation plan. Penetration testing is offered as a separate service on request." }
+      ],
+      closingTitle: "Secure your business before it's too late",
+      closingText: "We'll give you a security audit and a clear proposal, with a fixed cost. The first assessment is free.",
+      closingCta: "Request an assessment"
+    }
+  },
+
+  backup: {
+    ro: {
+      metaTitle: "Soluții Backup & Disaster Recovery | Backup Imutabil",
+      metaDesc: "Soluții de backup pentru companii: backup imutabil anti-ransomware, disaster recovery și backup Microsoft 365. Partener Veeam. Protejați-vă datele.",
+      eyebrow: "Backup & continuitate",
+      h1: "Soluții de backup și disaster recovery",
+      lead: "O soluție de backup corectă e ultima linie de apărare împotriva ransomware-ului și a pierderii de date. Implementăm backup imutabil, backup Microsoft 365 și planuri de disaster recovery testate, cu obiective clare de recuperare. Partener Veeam.",
+      ctaPrimary: "Solicitați o evaluare",
+      ctaGhost: "Discutați cu un specialist",
+      introTitle: "Ce înseamnă backup cu NCS",
+      introText: "Un backup nu e cu adevărat backup până nu l-ai testat. Proiectăm soluția în jurul datelor dumneavoastră critice și al obiectivelor de recuperare (RPO/RTO), cu copii imutabile, local și în cloud, și verificăm periodic că restaurarea chiar funcționează.",
+      includesTitle: "Ce acoperim",
+      includesLead: "Backup complet, de la stații și servere până la Microsoft 365.",
+      includes: [
+        { ic: "lock", t: "Backup imutabil (WORM)", d: "Copii care nu pot fi șterse sau modificate — nici de un atacator cu drepturi de administrator. Apărarea decisivă anti-ransomware." },
+        { ic: "cloud", t: "Backup Microsoft 365", d: "Protecție pentru Exchange, SharePoint, OneDrive și Teams. Microsoft vă ține datele, dar nu le face backup pe termen lung — e responsabilitatea dumneavoastră." },
+        { ic: "continuity", t: "Disaster recovery (RPO/RTO)", d: "Plan de recuperare cu obiective clare de timp și de date, ca să reveniți rapid după un incident major." },
+        { ic: "server", t: "Backup local & cloud", d: "Copii pe NAS imutabil local plus în cloud, după regula 3-2-1, ca să fiți acoperiți și la dezastru fizic — incendiu, furt, defecțiune." },
+        { ic: "check", t: "Testare & verificare restore", d: "Un backup netestat nu e un backup. Verificăm periodic că restaurarea funcționează, nu doar că job-ul rulează." },
+        { ic: "shield", t: "Protecție anti-ransomware", d: "Backup izolat de rețea, versionare și alerte, ca un atac să nu vă cripteze inclusiv copiile de siguranță." }
+      ],
+      processTitle: "Cum lucrăm",
+      processLead: "De la ce date sunt critice la un backup testat și monitorizat.",
+      process: [
+        { t: "1. Audit date & obiective", d: "Identificăm datele critice și stabilim RPO/RTO: cât vă permiteți să pierdeți și cât de repede trebuie să reveniți." },
+        { t: "2. Proiectarea soluției", d: "Alegem tehnologia și arhitectura — imutabil, local plus cloud, 3-2-1 — potrivite datelor și bugetului dumneavoastră." },
+        { t: "3. Implementare & prima copie", d: "Configurăm backup-ul, criptarea și retenția, și validăm prima copie completă." },
+        { t: "4. Testare & monitorizare", d: "Monitorizăm job-urile, alertăm la eșec și testăm periodic restaurarea, cu rapoarte lunare." }
+      ],
+      slaTitle: "Obiective de recuperare (RPO / RTO)",
+      sla: [
+        { t: "RPO scurt", d: "pierdere minimă de date între copii" },
+        { t: "RTO rapid", d: "repunere în funcțiune în ore, nu zile" },
+        { t: "Retenție flexibilă", d: "zile, luni sau ani, după cerințe și reglementări" }
+      ],
+      whyTitle: "De ce NCS pentru backup",
+      why: [
+        { t: "Imutabil anti-ransomware", d: "Copiile nu pot fi șterse de un atacator — exact ce lipsește în majoritatea firmelor lovite de ransomware." },
+        { t: "Partener Veeam", d: "Tehnologii de top pentru backup și replicare, inclusiv Veeam, nu soluții improvizate." },
+        { t: "Testat, nu doar configurat", d: "Verificăm periodic că restaurarea funcționează — altfel aflați că backup-ul e inutil exact când aveți nevoie de el." },
+        { t: "NIS2 & continuitate", d: "Backup și disaster recovery sunt cerințe directe NIS2 Art. 21 pentru continuitatea activității." }
+      ],
+      faqTitle: "Întrebări frecvente",
+      faq: [
+        { q: "Cât costă o soluție de backup?", a: "Depinde de volumul de date, de obiectivele de recuperare (RPO/RTO) și de retenția dorită. După o scurtă evaluare primiți o propunere clară, cu cost fix. Prima consultație este gratuită." },
+        { q: "Ce înseamnă backup imutabil?", a: "Un backup imutabil (WORM — write once, read many) nu poate fi modificat sau șters pe perioada de retenție, nici de un administrator, nici de un atacator cu drepturi de admin. E apărarea decisivă împotriva ransomware-ului, care de obicei șterge întâi copiile de siguranță." },
+        { q: "De ce am nevoie de backup pentru Microsoft 365? Nu face Microsoft?", a: "Microsoft garantează disponibilitatea serviciului, nu recuperarea datelor dumneavoastră pe termen lung. Coșul de reciclare M365 păstrează datele doar 30–93 de zile. Pentru ștergeri accidentale, atacuri sau retenție mai lungă, aveți nevoie de un backup M365 separat." },
+        { q: "Cât durează restaurarea datelor după un incident?", a: "Depinde de volum și de obiectivul de recuperare (RTO) agreat. Proiectăm soluția exact în jurul acestui obiectiv și o testăm, ca restaurarea să dureze ore, nu zile." },
+        { q: "Ce este regula 3-2-1?", a: "Trei copii ale datelor, pe două tipuri de suport diferite, dintre care una în altă locație (off-site). E standardul minim pentru a fi protejat și la dezastru fizic, nu doar la o ștergere accidentală." }
+      ],
+      closingTitle: "Nu lăsați datele firmei la mila norocului",
+      closingText: "Vă facem o evaluare și o propunere de backup și disaster recovery cu cost fix. Prima consultație este gratuită.",
+      closingCta: "Solicitați o evaluare"
+    },
+    en: {
+      metaTitle: "Backup & Disaster Recovery | Immutable Backup – NCS",
+      metaDesc: "Backup solutions for companies: immutable anti-ransomware backup, disaster recovery and Microsoft 365 backup. Veeam partner. Protect your data.",
+      eyebrow: "Backup & continuity",
+      h1: "Backup and disaster recovery solutions",
+      lead: "A proper backup is the last line of defense against ransomware and data loss. We implement immutable backup, Microsoft 365 backup and tested disaster recovery plans, with clear recovery objectives. Veeam partner.",
+      ctaPrimary: "Request an assessment",
+      ctaGhost: "Talk to a specialist",
+      introTitle: "What backup with NCS means",
+      introText: "A backup isn't really a backup until you've tested it. We design the solution around your critical data and recovery objectives (RPO/RTO), with immutable copies, local and in the cloud, and we regularly verify that restore actually works.",
+      includesTitle: "What we cover",
+      includesLead: "Full backup, from workstations and servers to Microsoft 365.",
+      includes: [
+        { ic: "lock", t: "Immutable backup (WORM)", d: "Copies that can't be deleted or changed — not even by an attacker with admin rights. The decisive anti-ransomware defense." },
+        { ic: "cloud", t: "Microsoft 365 backup", d: "Protection for Exchange, SharePoint, OneDrive and Teams. Microsoft keeps your data available but doesn't back it up long term — that's your responsibility." },
+        { ic: "continuity", t: "Disaster recovery (RPO/RTO)", d: "A recovery plan with clear time and data objectives, so you bounce back fast after a major incident." },
+        { ic: "server", t: "Local & cloud backup", d: "Copies on a local immutable NAS plus in the cloud, following the 3-2-1 rule, so you're covered against physical disaster too — fire, theft, failure." },
+        { ic: "check", t: "Restore testing & verification", d: "An untested backup isn't a backup. We regularly verify that restore works, not just that the job runs." },
+        { ic: "shield", t: "Anti-ransomware protection", d: "Network-isolated backup, versioning and alerts, so an attack can't encrypt your backup copies too." }
+      ],
+      processTitle: "How we work",
+      processLead: "From which data is critical to a tested, monitored backup.",
+      process: [
+        { t: "1. Data audit & objectives", d: "We identify critical data and set RPO/RTO: how much you can afford to lose and how fast you must recover." },
+        { t: "2. Solution design", d: "We pick the technology and architecture — immutable, local plus cloud, 3-2-1 — that fit your data and budget." },
+        { t: "3. Implementation & first copy", d: "We configure backup, encryption and retention, and validate the first full copy." },
+        { t: "4. Testing & monitoring", d: "We monitor jobs, alert on failures and periodically test restore, with monthly reports." }
+      ],
+      slaTitle: "Recovery objectives (RPO / RTO)",
+      sla: [
+        { t: "Short RPO", d: "minimal data loss between copies" },
+        { t: "Fast RTO", d: "back up and running in hours, not days" },
+        { t: "Flexible retention", d: "days, months or years, per your needs and regulations" }
+      ],
+      whyTitle: "Why NCS for backup",
+      why: [
+        { t: "Immutable, anti-ransomware", d: "Copies an attacker can't delete — exactly what's missing in most companies hit by ransomware." },
+        { t: "Veeam partner", d: "Top-tier backup and replication technology, including Veeam, not improvised solutions." },
+        { t: "Tested, not just configured", d: "We regularly verify that restore works — otherwise you find out the backup is useless right when you need it." },
+        { t: "NIS2 & continuity", d: "Backup and disaster recovery are direct NIS2 Article 21 requirements for business continuity." }
+      ],
+      faqTitle: "Frequently asked questions",
+      faq: [
+        { q: "How much does a backup solution cost?", a: "It depends on data volume, recovery objectives (RPO/RTO) and the retention you want. After a short assessment you get a clear proposal with a fixed cost. The first consultation is free." },
+        { q: "What does immutable backup mean?", a: "An immutable backup (WORM — write once, read many) can't be changed or deleted during the retention period, not by an administrator and not by an attacker with admin rights. It's the decisive defense against ransomware, which usually deletes backups first." },
+        { q: "Why do I need backup for Microsoft 365? Doesn't Microsoft do it?", a: "Microsoft guarantees service availability, not long-term recovery of your data. The M365 recycle bin only keeps data for 30–93 days. For accidental deletion, attacks or longer retention, you need a separate M365 backup." },
+        { q: "How long does it take to restore data after an incident?", a: "It depends on volume and the agreed recovery objective (RTO). We design the solution around that objective and test it, so restore takes hours, not days." },
+        { q: "What is the 3-2-1 rule?", a: "Three copies of your data, on two different media types, one of them off-site. It's the minimum standard to be protected against physical disaster, not just accidental deletion." }
+      ],
+      closingTitle: "Don't leave your company's data to luck",
+      closingText: "We'll give you an assessment and a backup and disaster recovery proposal with a fixed cost. The first consultation is free.",
+      closingCta: "Request an assessment"
+    }
   }
 };
