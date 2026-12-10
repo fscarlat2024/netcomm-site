@@ -2,8 +2,8 @@
 module.exports = {
   outsourcing: {
     ro: {
-      metaTitle: "Externalizare IT & servicii gestionate de cybersecurity | NCS",
-      metaDesc: "Externalizare IT și outsourcing de cybersecurity pentru companii din România: helpdesk, rețea Fortinet, securitate gestionată, Microsoft 365, backup și conformitate NIS2 — pe contract cu SLA și cost fix lunar.",
+      metaTitle: "Externalizare IT București | Servicii IT Gestionate – NCS",
+      metaDesc: "Externalizare IT pentru companii din București: administrare, suport și mentenanță IT la cost fix lunar, cu SLA. Securitate și backup incluse. Cere ofertă.",
       eyebrow: "Servicii IT gestionate",
       h1: "Externalizare IT și servicii de cybersecurity gestionate",
       lead: "NCS preia integral infrastructura IT a companiei dumneavoastră — rețea, securitate, cloud și suport — pe un contract clar, cu SLA și cost fix lunar. Un singur partener, în loc de mai mulți furnizori și un IT-ist suprasolicitat.",
@@ -55,8 +55,8 @@ module.exports = {
       closingCta: "Solicitați o ofertă"
     },
     en: {
-      metaTitle: "IT Outsourcing & Managed Cybersecurity Services | NCS",
-      metaDesc: "IT outsourcing and managed cybersecurity for companies in Romania: helpdesk, Fortinet network, managed security, Microsoft 365, backup and NIS2 compliance — on a contract with an SLA and a fixed monthly cost.",
+      metaTitle: "IT Outsourcing Bucharest | Managed IT Services – NCS",
+      metaDesc: "IT outsourcing for companies in Bucharest: IT administration, support and maintenance at a fixed monthly cost, with SLA. Security and backup included.",
       eyebrow: "Managed IT services",
       h1: "IT Outsourcing and Managed Cybersecurity Services",
       lead: "NCS takes full ownership of your company's IT infrastructure — network, security, cloud and support — on a clear contract, with an SLA and a fixed monthly cost. One partner, instead of several vendors and one overloaded IT person.",
@@ -111,8 +111,8 @@ module.exports = {
 
   m365: {
     ro: {
-      metaTitle: "Soluții Microsoft 365 pentru companii | Implementare & Migrare — NCS",
-      metaDesc: "Soluții Microsoft 365 pentru companii din România: implementare tenant, migrare email și date fără downtime, licențiere corectă, securitate (Defender, MFA), Teams, SharePoint, Exchange și backup M365.",
+      metaTitle: "Microsoft 365 pentru Companii | Implementare & Migrare – NCS",
+      metaDesc: "Microsoft 365 pentru companii: implementare, migrare email și date fără downtime, licențiere corectă, securitate (Defender, MFA) și backup M365.",
       eyebrow: "Microsoft 365",
       h1: "Soluții Microsoft 365 pentru compania dumneavoastră",
       lead: "Implementăm, migrăm și administrăm Microsoft 365 complet — de la licențiere corectă și migrarea fără downtime, până la securizare și backup. Partener Microsoft, cu datele dumneavoastră păstrate exclusiv în propriul tenant.",
@@ -158,8 +158,8 @@ module.exports = {
       closingCta: "Solicitați o ofertă"
     },
     en: {
-      metaTitle: "Microsoft 365 Solutions for Companies | Setup & Migration — NCS",
-      metaDesc: "Microsoft 365 solutions for companies in Romania: tenant setup, email and data migration with no downtime, right-sized licensing, security (Defender, MFA), Teams, SharePoint, Exchange and M365 backup.",
+      metaTitle: "Microsoft 365 for Companies | Setup & Migration – NCS",
+      metaDesc: "Microsoft 365 for companies: setup, email and data migration with no downtime, right-sized licensing, security (Defender, MFA) and M365 backup.",
       eyebrow: "Microsoft 365",
       h1: "Microsoft 365 Solutions for Your Company",
       lead: "We implement, migrate and manage Microsoft 365 end to end — from right-sized licensing and downtime-free migration to hardening and backup. A Microsoft partner, with your data kept exclusively in your own tenant.",

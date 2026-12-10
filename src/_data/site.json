@@ -76,8 +76,8 @@
     }
   ],
   "ro": {
-    "metaTitle": "NCS - Net Communications System | Cybersecurity & Servicii IT enterprise",
-    "metaDesc": "IT la nivel enterprise pentru compania dumneavoastră: cybersecurity, arhitectură de rețea Fortinet, Microsoft 365, conformitate NIS2 și suport IT dedicat. Partener Fortinet & Microsoft.",
+    "metaTitle": "Cybersecurity, NIS2 și Servicii IT | NCS București",
+    "metaDesc": "Servicii IT și cybersecurity pentru companii din București: conformitate NIS2, rețea Fortinet, Microsoft 365, backup imutabil. Partener Fortinet & Microsoft.",
     "badge": "Partener Fortinet & Microsoft 365",
     "heroTitle": "IT la nivel enterprise pentru compania dumneavoastră",
     "heroLead": "NCS digitizează, securizează și optimizează infrastructura IT a companiei dumneavoastră - de la arhitectura de rețea Fortinet la cloud-ul Microsoft 365 și conformitatea NIS2. Un singur partener pentru întreaga zonă de tehnologie.",
@@ -142,8 +142,8 @@
     "rights": "Toate drepturile rezervate."
   },
   "en": {
-    "metaTitle": "NCS - Net Communications System | Enterprise Cybersecurity & IT Services",
-    "metaDesc": "Enterprise-grade IT for your company: cybersecurity, Fortinet network architecture, Microsoft 365, NIS2 compliance and dedicated IT support. Fortinet & Microsoft partner.",
+    "metaTitle": "Cybersecurity, NIS2 & IT Services | NCS Bucharest",
+    "metaDesc": "IT services and cybersecurity for companies in Bucharest: NIS2 compliance, Fortinet network, Microsoft 365 and immutable backup. Fortinet & Microsoft partner.",
     "badge": "Fortinet & Microsoft 365 Partner",
     "heroTitle": "Enterprise-grade IT for your company",
     "heroLead": "NCS digitizes, secures and optimizes your company's IT infrastructure - from Fortinet network architecture to the Microsoft 365 cloud and NIS2 compliance. A single partner for the whole of technology.",
@@ -942,8 +942,8 @@
   ],
   "nis2page": {
     "ro": {
-      "metaTitle": "Conformitate NIS2 România: cerințe, pași și checker gratuit | NCS",
-      "metaDesc": "Ce înseamnă NIS2 pentru compania dumneavoastră: cui se aplică, ce riscați și ce măsuri sunt obligatorii. Plus un checker gratuit de conformitate NIS2 în 2 minute.",
+      "metaTitle": "Conformitate NIS2 România | Audit și Implementare – NCS",
+      "metaDesc": "Conformitate NIS2 pentru companii: audit, implementare și documentație, cu garanție. Checker NIS2 gratuit în 2 minute. Partener Fortinet & Microsoft.",
       "eyebrow": "Conformitate NIS2",
       "h1": "Conformitate NIS2 pentru compania dumneavoastră",
       "lead": "NIS2 este deja lege în România. Vă explicăm, fără jargon, cui se aplică, ce riscați și ce aveți de făcut — și vă punem la dispoziție un checker gratuit ca să vedeți în 2 minute unde vă aflați.",
@@ -1182,8 +1182,8 @@
       ]
     },
     "en": {
-      "metaTitle": "NIS2 Compliance in Romania: requirements, steps & free checker | NCS",
-      "metaDesc": "What NIS2 means for your company: who it applies to, what you risk and which measures are mandatory. Plus a free NIS2 compliance checker in 2 minutes.",
+      "metaTitle": "NIS2 Compliance Romania | Audit & Implementation – NCS",
+      "metaDesc": "NIS2 compliance for companies: audit, implementation and documentation, with a guarantee. Free NIS2 checker in 2 minutes. Fortinet & Microsoft partner.",
       "eyebrow": "NIS2 Compliance",
       "h1": "NIS2 compliance for your company",
       "lead": "NIS2 is already law in Romania. We explain, without jargon, who it applies to, what you risk and what you need to do — and we give you a free checker to see where you stand in 2 minutes.",
