@@ -50,6 +50,72 @@ module.exports = {
         { q: "Îmi pierd controlul asupra infrastructurii?", a: "Nu. Datele și conturile rămân ale dumneavoastră, în tenantul și pe echipamentele dumneavoastră. Noi administrăm, dar proprietatea și deciziile strategice vă aparțin." },
         { q: "Pentru ce mărime de firmă este potrivit?", a: "Serviciile sunt gândite pentru companii mici și mijlocii, de la câțiva utilizatori până la câteva sute, inclusiv firme cu mai multe sedii." }
       ],
+      tech: {
+        title: "Detalii tehnice: cum administrăm infrastructura",
+        lead: "Externalizarea IT înseamnă instrumente, procese și controale concrete. Mai jos, ce rulează efectiv în spate.",
+        blocks: [
+          {
+            h: "Monitorizare și administrare (RMM)",
+            p: ["Fiecare stație și server rulează un agent de administrare (RMM) prin care monitorizăm starea, aplicăm patch-uri și intervenim remote, fără să întrerupem utilizatorul."],
+            list: [
+              "Monitorizare 24/7 a disponibilității, resurselor și evenimentelor critice",
+              "Patch management automat pentru Windows și aplicații terțe, cu ferestre și termene",
+              "Inventar hardware și software mereu actualizat",
+              "Automatizări și remediere proactivă a problemelor comune"
+            ]
+          },
+          {
+            h: "Helpdesk și ticketing cu SLA",
+            p: ["Suportul nu e la noroc: fiecare solicitare devine un tichet cu prioritate și timp de răspuns garantat, cu escaladare clară când e nevoie."],
+            list: [
+              "Suport pe telefon, email și remote, cu sesiuni securizate",
+              "Prioritizare și SLA: 15 minute pentru incidente critice",
+              "Escaladare către specialistul potrivit (rețea, securitate, cloud)",
+              "Istoric complet al tichetelor și documentarea soluțiilor"
+            ]
+          },
+          {
+            h: "Rețea și infrastructură Fortinet",
+            p: ["Administrăm rețeaua ca un întreg, nu dispozitive izolate: FortiGate, FortiSwitch și FortiAP configurate, segmentate și întreținute, cu vizibilitate centralizată."],
+            list: [
+              "FortiGate cu segmentare pe VLAN-uri și politici per-zonă",
+              "VPN IPsec/SSL pentru acces securizat de la distanță și între sedii",
+              "Wi-Fi gestionat (FortiAP) cu rețele separate pentru oaspeți și producție",
+              "Loguri centralizate pe FortiAnalyzer pentru vizibilitate și audit"
+            ]
+          },
+          {
+            h: "Securitate cibernetică gestionată",
+            p: ["Securitatea e inclusă în contract, pe straturi: endpoint, identitate și email, cu monitorizare și răspuns la incidente — fără să aveți nevoie de un SOC propriu."],
+            list: [
+              "EDR pe stații și servere, administrat central prin Intune",
+              "MFA și Conditional Access pe toate conturile",
+              "Securitate email și anti-phishing pe Microsoft 365",
+              "Hardening la standarde CIS și management al vulnerabilităților"
+            ]
+          },
+          {
+            h: "Backup și continuitate",
+            p: ["Ultima linie de apărare: backup imutabil, testat, după regula 3-2-1, inclusiv pentru datele din Microsoft 365, cu obiective de recuperare agreate."],
+            list: [
+              "Backup imutabil (WORM), local și în cloud",
+              "Backup Microsoft 365 (Exchange, SharePoint, OneDrive, Teams)",
+              "Testarea periodică a restaurării, nu doar rularea job-urilor",
+              "Plan de disaster recovery cu RPO/RTO definite"
+            ]
+          },
+          {
+            h: "Documentație, guvernanță și NIS2",
+            p: ["Administrarea nu stă în capul unui singur om. Documentăm infrastructura și procesele, cu rapoarte lunare și măsuri aliniate la NIS2 Art. 21."],
+            list: [
+              "Inventar de active și documentație tehnică actualizată",
+              "Runbook-uri pentru incidente și proceduri repetabile",
+              "Rapoarte lunare despre starea infrastructurii și a securității",
+              "Măsuri și dovezi utile direct la un audit de conformitate"
+            ]
+          }
+        ]
+      },
       closingTitle: "Scoateți IT-ul de pe lista dumneavoastră de griji",
       closingText: "Vă facem un audit și o propunere clară, cu SLA și cost fix. Prima consultație este gratuită.",
       closingCta: "Solicitați o ofertă"
@@ -103,6 +169,72 @@ module.exports = {
         { q: "Do I lose control of my infrastructure?", a: "No. Your data and accounts stay yours, in your tenant and on your equipment. We manage it, but ownership and strategic decisions remain with you." },
         { q: "What company size is this for?", a: "The services are designed for small and mid-sized companies, from a few users to a few hundred, including companies with multiple sites." }
       ],
+      tech: {
+        title: "Technical detail: how we run the infrastructure",
+        lead: "IT outsourcing means concrete tools, processes and controls. Here is what actually runs behind the scenes.",
+        blocks: [
+          {
+            h: "Monitoring and management (RMM)",
+            p: ["Every workstation and server runs a management agent (RMM) through which we monitor health, apply patches and intervene remotely, without interrupting the user."],
+            list: [
+              "24/7 monitoring of availability, resources and critical events",
+              "Automatic patch management for Windows and third-party apps, with windows and deadlines",
+              "Always up-to-date hardware and software inventory",
+              "Automation and proactive remediation of common issues"
+            ]
+          },
+          {
+            h: "Helpdesk and ticketing with SLA",
+            p: ["Support is not left to chance: every request becomes a ticket with a priority and a guaranteed response time, with clear escalation when needed."],
+            list: [
+              "Support by phone, email and remote, over secure sessions",
+              "Prioritization and SLA: 15 minutes for critical incidents",
+              "Escalation to the right specialist (network, security, cloud)",
+              "Full ticket history and documented solutions"
+            ]
+          },
+          {
+            h: "Network and Fortinet infrastructure",
+            p: ["We manage the network as a whole, not isolated devices: FortiGate, FortiSwitch and FortiAP configured, segmented and maintained, with centralized visibility."],
+            list: [
+              "FortiGate with VLAN segmentation and per-zone policies",
+              "IPsec/SSL VPN for secure remote and site-to-site access",
+              "Managed Wi-Fi (FortiAP) with separate networks for guests and production",
+              "Centralized logs on FortiAnalyzer for visibility and audit"
+            ]
+          },
+          {
+            h: "Managed cybersecurity",
+            p: ["Security is included in the contract, in layers: endpoint, identity and email, with monitoring and incident response — without needing a SOC of your own."],
+            list: [
+              "EDR on workstations and servers, managed centrally through Intune",
+              "MFA and Conditional Access on all accounts",
+              "Email security and anti-phishing on Microsoft 365",
+              "CIS-standard hardening and vulnerability management"
+            ]
+          },
+          {
+            h: "Backup and continuity",
+            p: ["The last line of defense: immutable, tested backup following the 3-2-1 rule, including for Microsoft 365 data, with agreed recovery objectives."],
+            list: [
+              "Immutable backup (WORM), local and in the cloud",
+              "Microsoft 365 backup (Exchange, SharePoint, OneDrive, Teams)",
+              "Periodic restore testing, not just running the jobs",
+              "A disaster recovery plan with defined RPO/RTO"
+            ]
+          },
+          {
+            h: "Documentation, governance and NIS2",
+            p: ["Management does not live in one person's head. We document the infrastructure and the processes, with monthly reports and measures aligned with NIS2 Article 21."],
+            list: [
+              "Asset inventory and up-to-date technical documentation",
+              "Runbooks for incidents and repeatable procedures",
+              "Monthly reports on infrastructure and security status",
+              "Measures and evidence directly useful at a compliance audit"
+            ]
+          }
+        ]
+      },
       closingTitle: "Take IT off your list of worries",
       closingText: "We'll give you an audit and a clear proposal, with an SLA and a fixed cost. The first consultation is free.",
       closingCta: "Request a quote"
@@ -153,6 +285,73 @@ module.exports = {
         { q: "Microsoft face backup la datele mele?", a: "Nu la nivelul la care credeți. Coșul de reciclare și retenția Microsoft sunt limitate (zile, nu luni) și nu vă protejează de ransomware sau ștergeri masive. De aceea adăugăm backup imutabil separat." },
         { q: "Microsoft 365 sau Google Workspace?", a: "Ambele sunt bune, dar pentru firmele care folosesc Office, au nevoie de securitate integrată (Defender, Intune) și de conformitate NIS2, Microsoft 365 este de obicei alegerea mai completă." }
       ],
+      tech: {
+        title: "Detalii tehnice: cum configurăm Microsoft 365",
+        lead: "Diferența dintre un tenant pe setări implicite și unul configurat corect stă în detalii. Mai jos, ce implementăm concret.",
+        blocks: [
+          {
+            h: "Identitate și acces (Entra ID)",
+            p: ["Identitatea e noul perimetru. Configurăm autentificarea și accesul astfel încât o parolă compromisă să nu însemne acces în tenant."],
+            list: [
+              "MFA pe toate conturile, cu metode rezistente la phishing pe cele privilegiate",
+              "Conditional Access după dispozitiv, locație și nivel de risc",
+              "Blocarea protocoalelor de autentificare vechi (legacy auth)",
+              "PIM pentru rolurile de administrator și conturi break-glass",
+              "Self-service password reset (SSPR) cu politici de parole robuste"
+            ]
+          },
+          {
+            h: "Securitate email (Defender for Office 365)",
+            p: ["Emailul e principala poartă de intrare. Securizăm Exchange Online dincolo de filtrul standard și autentificăm corect domeniul."],
+            list: [
+              "Safe Links și Safe Attachments împotriva linkurilor și atașamentelor malițioase",
+              "Protecție anti-phishing și anti-impersonation",
+              "SPF, DKIM și DMARC configurate corect pe domeniu",
+              "Politici anti-spam și anti-malware, cu carantină și rapoarte"
+            ]
+          },
+          {
+            h: "Dispozitive și endpoint (Intune)",
+            p: ["Legăm accesul de dispozitive conforme: doar un endpoint administrat și securizat ajunge la datele firmei."],
+            list: [
+              "Înrolare și administrare a dispozitivelor prin Intune (MDM/MAM)",
+              "Compliance policies legate de Conditional Access",
+              "BitLocker cu TPM și reguli ASR aplicate prin politici",
+              "Distribuția și actualizarea aplicațiilor, centralizat"
+            ]
+          },
+          {
+            h: "Migrare fără downtime",
+            p: ["Mutăm email și date în ferestre controlate, cu plan de backup, testare și rollback, ca utilizatorii să nu simtă întreruperi."],
+            list: [
+              "Migrare cutover sau hibridă, în funcție de volum și cerințe",
+              "Gestionarea corectă a DNS: MX, Autodiscover, SPF/DKIM",
+              "Coexistență temporară acolo unde e nevoie, fără pierdere de mail",
+              "Validare și backup înainte de tăierea finală (cutover)"
+            ]
+          },
+          {
+            h: "Colaborare și guvernarea datelor",
+            p: ["Teams, SharePoint și OneDrive aduc colaborare, dar și risc de partajare necontrolată. Le configurăm cu politici clare și, unde e cazul, cu protecția datelor din Purview."],
+            list: [
+              "Politici de partajare externă și permisiuni pe SharePoint/Teams",
+              "Sensitivity labels pentru clasificarea și criptarea documentelor",
+              "DLP pentru date sensibile (ex. CNP, IBAN)",
+              "Retenție și arhivare conform cerințelor legale"
+            ]
+          },
+          {
+            h: "Backup Microsoft 365",
+            p: ["Microsoft garantează disponibilitatea serviciului, nu recuperarea datelor pe termen lung — coșul de reciclare ține doar 30–93 de zile. Adăugăm un backup M365 dedicat."],
+            list: [
+              "Exchange Online, SharePoint, OneDrive și Teams",
+              "Restaurare punctuală (point-in-time) și la nivel de element",
+              "Copie imutabilă, stocată separat de tenant",
+              "Retenție lungă, dincolo de limitele native M365"
+            ]
+          }
+        ]
+      },
       closingTitle: "Microsoft 365, configurat și securizat corect",
       closingText: "Vă facem o evaluare și o propunere de licențiere și migrare. Prima consultație este gratuită.",
       closingCta: "Solicitați o ofertă"
@@ -200,6 +399,73 @@ module.exports = {
         { q: "Does Microsoft back up my data?", a: "Not to the extent you might think. Microsoft's recycle bin and retention are limited (days, not months) and don't protect you from ransomware or mass deletion. That's why we add separate immutable backup." },
         { q: "Microsoft 365 or Google Workspace?", a: "Both are good, but for companies that use Office, need integrated security (Defender, Intune) and NIS2 compliance, Microsoft 365 is usually the more complete choice." }
       ],
+      tech: {
+        title: "Technical detail: how we configure Microsoft 365",
+        lead: "The difference between a tenant on defaults and one configured properly lies in the details. Here is what we implement concretely.",
+        blocks: [
+          {
+            h: "Identity and access (Entra ID)",
+            p: ["Identity is the new perimeter. We configure authentication and access so that a compromised password does not mean access to the tenant."],
+            list: [
+              "MFA on all accounts, with phishing-resistant methods on privileged ones",
+              "Conditional Access based on device, location and risk level",
+              "Blocking of legacy authentication protocols",
+              "PIM for admin roles and break-glass accounts",
+              "Self-service password reset (SSPR) with strong password policies"
+            ]
+          },
+          {
+            h: "Email security (Defender for Office 365)",
+            p: ["Email is the main entry point. We secure Exchange Online beyond the standard filter and authenticate the domain correctly."],
+            list: [
+              "Safe Links and Safe Attachments against malicious links and attachments",
+              "Anti-phishing and anti-impersonation protection",
+              "SPF, DKIM and DMARC correctly configured on the domain",
+              "Anti-spam and anti-malware policies, with quarantine and reports"
+            ]
+          },
+          {
+            h: "Devices and endpoint (Intune)",
+            p: ["We tie access to compliant devices: only a managed, secured endpoint reaches company data."],
+            list: [
+              "Device enrollment and management through Intune (MDM/MAM)",
+              "Compliance policies tied into Conditional Access",
+              "BitLocker with TPM and ASR rules applied through policy",
+              "Centralized app deployment and updates"
+            ]
+          },
+          {
+            h: "Downtime-free migration",
+            p: ["We move email and data in controlled windows, with a backup, testing and rollback plan, so users feel no interruption."],
+            list: [
+              "Cutover or hybrid migration, depending on volume and requirements",
+              "Correct DNS handling: MX, Autodiscover, SPF/DKIM",
+              "Temporary coexistence where needed, with no mail loss",
+              "Validation and backup before the final cutover"
+            ]
+          },
+          {
+            h: "Collaboration and data governance",
+            p: ["Teams, SharePoint and OneDrive bring collaboration, but also the risk of uncontrolled sharing. We configure them with clear policies and, where needed, with Purview data protection."],
+            list: [
+              "External sharing policies and permissions on SharePoint/Teams",
+              "Sensitivity labels to classify and encrypt documents",
+              "DLP for sensitive data (e.g. national ID, IBAN)",
+              "Retention and archiving per legal requirements"
+            ]
+          },
+          {
+            h: "Microsoft 365 backup",
+            p: ["Microsoft guarantees service availability, not long-term data recovery — the recycle bin keeps it for only 30–93 days. We add a dedicated M365 backup."],
+            list: [
+              "Exchange Online, SharePoint, OneDrive and Teams",
+              "Point-in-time and item-level restore",
+              "An immutable copy, stored separately from the tenant",
+              "Long retention, beyond native M365 limits"
+            ]
+          }
+        ]
+      },
       closingTitle: "Microsoft 365, configured and secured properly",
       closingText: "We'll give you an assessment and a licensing and migration proposal. The first consultation is free.",
       closingCta: "Request a quote"
