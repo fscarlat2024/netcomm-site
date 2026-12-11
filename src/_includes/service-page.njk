@@ -87,6 +87,30 @@
   </div>
 </section>
 
+{% if s.tech %}
+<section class="section" id="tehnic">
+  <div class="wrap">
+    <div class="head reveal">
+      <h2>{{ s.tech.title }}</h2>
+      <p class="sub">{{ s.tech.lead }}</p>
+    </div>
+    <div class="svc-tech reveal">
+      {% for b in s.tech.blocks %}
+      <article class="svc-tech-block">
+        <h3>{{ b.h }}</h3>
+        {% for para in b.p %}<p>{{ para }}</p>{% endfor %}
+        {% if b.list %}
+        <ul class="svc-tech-list">
+          {% for li in b.list %}<li>{{ li }}</li>{% endfor %}
+        </ul>
+        {% endif %}
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
 <section class="section" id="intrebari">
   <div class="wrap">
     <div class="head reveal">

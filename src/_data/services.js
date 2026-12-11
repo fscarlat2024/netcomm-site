@@ -256,6 +256,77 @@ module.exports = {
         { q: "Cum ne protejăm de ransomware?", a: "Pe mai multe straturi: EDR pe endpointuri, segmentare de rețea, securizarea email-ului, MFA și — esențial — backup imutabil pe care atacatorul nu-l poate șterge. Niciun strat singur nu e suficient." },
         { q: "Faceți audit de securitate și teste de penetrare?", a: "Da. Facem audituri de securitate și scanări de vulnerabilități periodice, cu raport și plan de remediere prioritizat. Testarea de penetrare o oferim ca serviciu separat, la cerere." }
       ],
+      tech: {
+        title: "Detalii tehnice: ce implementăm, concret",
+        lead: "Fiecare strat de protecție înseamnă controale și configurări specifice. Mai jos, ce punem efectiv în practică.",
+        blocks: [
+          {
+            h: "Protecție endpoint (EDR/XDR)",
+            p: ["Administrăm EDR pe stații și servere — Microsoft Defender for Endpoint sau Bitdefender GravityZone — cu detecție comportamentală, nu doar semnături. Politicile se aplică centralizat prin Microsoft Intune sau consola de management, nu manual per-dispozitiv."],
+            list: [
+              "Reguli ASR care blochează macro-uri Office, scripturi ofuscate și procese-copil suspecte",
+              "Controlled Folder Access și protecție dedicată anti-ransomware pe folderele critice",
+              "Tamper Protection activat, ca malware-ul să nu poată opri antivirusul",
+              "BitLocker cu TPM pe toate dispozitivele, cu escrow al cheilor de recuperare",
+              "Izolarea automată din rețea a unui endpoint compromis"
+            ]
+          },
+          {
+            h: "Rețea și firewall Fortinet",
+            p: ["Configurăm FortiGate cu segmentare pe VLAN-uri și politici per-zonă, ca o breșă pe un dispozitiv să nu se propage în toată rețeaua. Inspecția de trafic merge mult dincolo de un simplu router."],
+            list: [
+              "IPS/IDS pentru detecția și blocarea exploit-urilor cunoscute",
+              "Inspecție SSL/TLS și filtrare web pe categorii",
+              "Application control și blocare geografică a traficului nedorit",
+              "Segmentare separată pentru birouri, servere, producție/OT și dispozitive IoT",
+              "VPN IPsec și SSL pentru acces securizat de la distanță și între sedii"
+            ]
+          },
+          {
+            h: "Identitate și control acces (Entra ID)",
+            p: ["Compromiterea unei parole nu trebuie să însemne acces în sistem. Implementăm autentificare puternică și acces condiționat, cu principiul privilegiului minim."],
+            list: [
+              "MFA pe toate conturile, cu metode rezistente la phishing pe cele privilegiate",
+              "Conditional Access după conformitatea dispozitivului, locație și nivel de risc",
+              "Blocarea protocoalelor de autentificare vechi (legacy auth)",
+              "PIM pentru rolurile de administrator — activare la cerere, cu durată limitată",
+              "Conturi break-glass separate și monitorizate"
+            ]
+          },
+          {
+            h: "Securitate email și anti-phishing",
+            p: ["Emailul rămâne principala poartă de intrare a atacatorilor. Securizăm Microsoft 365 cu Defender for Office 365 și cu autentificarea corectă a domeniului."],
+            list: [
+              "Safe Links și Safe Attachments împotriva linkurilor și atașamentelor malițioase",
+              "Protecție anti-impersonation și anti-spoofing",
+              "SPF, DKIM și DMARC configurate corect pe domeniu",
+              "Filtrare anti-spam și anti-malware, cu carantină și rapoarte",
+              "Campanii simulate de phishing pentru instruirea angajaților"
+            ]
+          },
+          {
+            h: "Monitorizare, logare și răspuns la incidente",
+            p: ["Fără vizibilitate nu există detecție — iar NIS2 cere notificarea unui incident semnificativ în 24 de ore. Centralizăm logurile, le corelăm și le monitorizăm, cu alertare și un plan de răspuns.", "Pe infrastructură Fortinet folosim FortiAnalyzer pentru agregarea și corelarea logurilor; acolo unde e nevoie, adăugăm un SIEM pentru corelare multi-sursă."],
+            list: [
+              "Colectare centralizată a logurilor de pe firewall, endpointuri și servere",
+              "Alertare proactivă pe evenimentele de securitate relevante",
+              "Plan de răspuns la incidente cu roluri și fluxul de notificare DNSC",
+              "Triaj al alertelor, ca echipa să nu se înece în zgomot"
+            ]
+          },
+          {
+            h: "Audit, hardening și management vulnerabilități",
+            p: ["Închidem găurile înainte să le găsească atacatorii, printr-un ciclu continuu de evaluare și remediere, aliniat la cerințele NIS2 Art. 21."],
+            list: [
+              "Scanări periodice de vulnerabilități, interne și externe",
+              "Hardening la standarde CIS/BSI, aplicat prin politici",
+              "Patch management cu termene (ex. vulnerabilități critice în 14 zile)",
+              "Prioritizarea remedierii după CVSS și expunerea reală",
+              "Documentație de conformitate utilă direct la audit"
+            ]
+          }
+        ]
+      },
       closingTitle: "Securizați-vă afacerea înainte să fie prea târziu",
       closingText: "Vă facem un audit de securitate și o propunere clară, cu cost fix. Prima evaluare este gratuită.",
       closingCta: "Solicitați o evaluare"
@@ -309,6 +380,77 @@ module.exports = {
         { q: "How do we protect against ransomware?", a: "On several layers: endpoint EDR, network segmentation, email security, MFA and — crucially — immutable backup the attacker can't delete. No single layer is enough." },
         { q: "Do you do security audits and penetration tests?", a: "Yes. We run periodic security audits and vulnerability scans, with a report and a prioritized remediation plan. Penetration testing is offered as a separate service on request." }
       ],
+      tech: {
+        title: "Technical detail: what we implement, concretely",
+        lead: "Each protection layer means specific controls and configuration. Here is what we actually put in place.",
+        blocks: [
+          {
+            h: "Endpoint protection (EDR/XDR)",
+            p: ["We manage EDR on workstations and servers — Microsoft Defender for Endpoint or Bitdefender GravityZone — with behavioral detection, not just signatures. Policies are applied centrally through Microsoft Intune or the management console, not by hand per device."],
+            list: [
+              "ASR rules that block Office macros, obfuscated scripts and suspicious child processes",
+              "Controlled Folder Access and dedicated anti-ransomware protection on critical folders",
+              "Tamper Protection enabled, so malware cannot disable the antivirus",
+              "BitLocker with TPM on every device, with recovery-key escrow",
+              "Automatic network isolation of a compromised endpoint"
+            ]
+          },
+          {
+            h: "Network and Fortinet firewall",
+            p: ["We configure FortiGate with VLAN segmentation and per-zone policies, so a breach on one device does not spread across the whole network. Traffic inspection goes far beyond a simple router."],
+            list: [
+              "IPS/IDS to detect and block known exploits",
+              "SSL/TLS inspection and category-based web filtering",
+              "Application control and geo-blocking of unwanted traffic",
+              "Separate segmentation for offices, servers, production/OT and IoT devices",
+              "IPsec and SSL VPN for secure remote and site-to-site access"
+            ]
+          },
+          {
+            h: "Identity and access control (Entra ID)",
+            p: ["A compromised password must not mean access to your systems. We implement strong authentication and conditional access, with least privilege."],
+            list: [
+              "MFA on all accounts, with phishing-resistant methods on privileged ones",
+              "Conditional Access based on device compliance, location and risk level",
+              "Blocking of legacy authentication protocols",
+              "PIM for admin roles — just-in-time activation, with limited duration",
+              "Separate, monitored break-glass accounts"
+            ]
+          },
+          {
+            h: "Email security and anti-phishing",
+            p: ["Email remains the main entry point for attackers. We secure Microsoft 365 with Defender for Office 365 and correct domain authentication."],
+            list: [
+              "Safe Links and Safe Attachments against malicious links and attachments",
+              "Anti-impersonation and anti-spoofing protection",
+              "SPF, DKIM and DMARC correctly configured on the domain",
+              "Anti-spam and anti-malware filtering, with quarantine and reports",
+              "Simulated phishing campaigns to train staff"
+            ]
+          },
+          {
+            h: "Monitoring, logging and incident response",
+            p: ["Without visibility there is no detection — and NIS2 requires notifying a significant incident within 24 hours. We centralize, correlate and monitor logs, with alerting and a response plan.", "On Fortinet infrastructure we use FortiAnalyzer to aggregate and correlate logs; where needed, we add a SIEM for multi-source correlation."],
+            list: [
+              "Centralized log collection from firewall, endpoints and servers",
+              "Proactive alerting on relevant security events",
+              "Incident response plan with roles and the DNSC notification flow",
+              "Alert triage, so the team is not drowned in noise"
+            ]
+          },
+          {
+            h: "Audit, hardening and vulnerability management",
+            p: ["We close the gaps before attackers find them, through a continuous cycle of assessment and remediation, aligned with NIS2 Article 21."],
+            list: [
+              "Periodic vulnerability scans, internal and external",
+              "Hardening to CIS/BSI standards, applied through policy",
+              "Patch management with deadlines (e.g. critical vulnerabilities within 14 days)",
+              "Remediation prioritized by CVSS and real exposure",
+              "Compliance documentation directly useful at audit"
+            ]
+          }
+        ]
+      },
       closingTitle: "Secure your business before it's too late",
       closingText: "We'll give you a security audit and a clear proposal, with a fixed cost. The first assessment is free.",
       closingCta: "Request an assessment"
@@ -365,6 +507,72 @@ module.exports = {
         { q: "Cât durează restaurarea datelor după un incident?", a: "Depinde de volum și de obiectivul de recuperare (RTO) agreat. Proiectăm soluția exact în jurul acestui obiectiv și o testăm, ca restaurarea să dureze ore, nu zile." },
         { q: "Ce este regula 3-2-1?", a: "Trei copii ale datelor, pe două tipuri de suport diferite, dintre care una în altă locație (off-site). E standardul minim pentru a fi protejat și la dezastru fizic, nu doar la o ștergere accidentală." }
       ],
+      tech: {
+        title: "Detalii tehnice: cum construim backup-ul",
+        lead: "O soluție de backup corectă înseamnă arhitectură, imutabilitate și testare. Mai jos, ce implementăm concret.",
+        blocks: [
+          {
+            h: "Backup imutabil (WORM)",
+            p: ["Copia imutabilă nu poate fi ștearsă sau criptată pe perioada de retenție — nici de un cont de administrator compromis. E apărarea decisivă, pentru că ransomware-ul șterge de obicei întâi copiile de siguranță."],
+            list: [
+              "Repository Veeam hardened pe Linux, cu imutabilitate la nivel de sistem de fișiere",
+              "Stocare obiect cu Object Lock (S3 sau compatibil) pentru copia din cloud",
+              "Retention lock configurat pe perioada cerută de reglementări",
+              "Versionare, ca o criptare să nu suprascrie copiile bune"
+            ]
+          },
+          {
+            h: "Regula 3-2-1: local și cloud",
+            p: ["Trei copii, pe două tipuri de suport, una off-site. Combinăm un NAS imutabil local pentru restaurare rapidă cu o copie în cloud pentru dezastru fizic — incendiu, furt, defecțiune."],
+            list: [
+              "Copie locală pe NAS/repository imutabil, pentru RTO scurt",
+              "Copie în cloud (off-site), criptată, pentru rezistență la dezastru",
+              "Criptare AES-256 la repaus și în tranzit",
+              "Ferestre de backup optimizate, ca să nu afecteze producția"
+            ]
+          },
+          {
+            h: "Backup Microsoft 365",
+            p: ["Microsoft garantează disponibilitatea serviciului, nu recuperarea datelor dumneavoastră pe termen lung — coșul de reciclare ține doar 30–93 de zile. Acoperim golul cu un backup M365 dedicat."],
+            list: [
+              "Exchange Online, SharePoint, OneDrive și Teams",
+              "Restaurare punctuală (point-in-time) și la nivel de element",
+              "Retenție lungă, dincolo de limitele native M365",
+              "Copie stocată separat de tenant, în repository controlat de dumneavoastră"
+            ]
+          },
+          {
+            h: "Disaster recovery (RPO/RTO)",
+            p: ["Proiectăm recuperarea în jurul a două obiective: cât vă permiteți să pierdeți (RPO) și cât de repede trebuie să reveniți (RTO). Apoi alegem tehnologia care le atinge."],
+            list: [
+              "Replicare de mașini virtuale pentru repunere rapidă în funcțiune",
+              "Instant recovery — pornirea VM-ului direct din backup",
+              "Runbook de recuperare documentat, cu pași și responsabili",
+              "Obiective RPO/RTO agreate și verificate, nu doar promise"
+            ]
+          },
+          {
+            h: "Testare și verificare restore",
+            p: ["Un backup netestat nu e un backup. Verificăm periodic că restaurarea chiar funcționează, nu doar că job-ul rulează fără eroare."],
+            list: [
+              "Teste de restaurare programate, cu validare automată a copiilor",
+              "Verificarea integrității datelor din backup",
+              "Rapoarte lunare cu starea job-urilor și a testelor",
+              "Alertare imediată la eșecul unui job"
+            ]
+          },
+          {
+            h: "Izolare și securitatea backup-ului",
+            p: ["Backup-ul în sine este o țintă. Îl izolăm și îl securizăm, ca un atac să nu vă cripteze inclusiv copiile de siguranță."],
+            list: [
+              "Repository izolat de rețeaua de producție",
+              "MFA și acces restricționat pe consola de backup",
+              "Monitorizarea activității neobișnuite pe repository",
+              "Backup și disaster recovery aliniate la NIS2 Art. 21 (continuitate)"
+            ]
+          }
+        ]
+      },
       closingTitle: "Nu lăsați datele firmei la mila norocului",
       closingText: "Vă facem o evaluare și o propunere de backup și disaster recovery cu cost fix. Prima consultație este gratuită.",
       closingCta: "Solicitați o evaluare"
@@ -418,6 +626,72 @@ module.exports = {
         { q: "How long does it take to restore data after an incident?", a: "It depends on volume and the agreed recovery objective (RTO). We design the solution around that objective and test it, so restore takes hours, not days." },
         { q: "What is the 3-2-1 rule?", a: "Three copies of your data, on two different media types, one of them off-site. It's the minimum standard to be protected against physical disaster, not just accidental deletion." }
       ],
+      tech: {
+        title: "Technical detail: how we build the backup",
+        lead: "A proper backup solution means architecture, immutability and testing. Here is what we implement concretely.",
+        blocks: [
+          {
+            h: "Immutable backup (WORM)",
+            p: ["An immutable copy cannot be deleted or encrypted during the retention period — not even by a compromised admin account. It is the decisive defense, because ransomware usually deletes the backups first."],
+            list: [
+              "Hardened Veeam repository on Linux, with filesystem-level immutability",
+              "Object storage with Object Lock (S3 or compatible) for the cloud copy",
+              "Retention lock set for the period your regulations require",
+              "Versioning, so an encryption event cannot overwrite the good copies"
+            ]
+          },
+          {
+            h: "The 3-2-1 rule: local and cloud",
+            p: ["Three copies, on two media types, one off-site. We combine a local immutable NAS for fast restore with a cloud copy for physical disaster — fire, theft, failure."],
+            list: [
+              "Local copy on an immutable NAS/repository, for short RTO",
+              "Encrypted cloud copy (off-site) for disaster resilience",
+              "AES-256 encryption at rest and in transit",
+              "Optimized backup windows, so production is not affected"
+            ]
+          },
+          {
+            h: "Microsoft 365 backup",
+            p: ["Microsoft guarantees service availability, not long-term recovery of your data — the recycle bin keeps it for only 30–93 days. We cover the gap with a dedicated M365 backup."],
+            list: [
+              "Exchange Online, SharePoint, OneDrive and Teams",
+              "Point-in-time and item-level restore",
+              "Long retention, beyond native M365 limits",
+              "A copy stored separately from the tenant, in a repository you control"
+            ]
+          },
+          {
+            h: "Disaster recovery (RPO/RTO)",
+            p: ["We design recovery around two objectives: how much you can afford to lose (RPO) and how fast you must recover (RTO). Then we pick the technology that meets them."],
+            list: [
+              "Virtual machine replication for fast return to service",
+              "Instant recovery — booting the VM straight from backup",
+              "A documented recovery runbook, with steps and owners",
+              "RPO/RTO objectives agreed and verified, not just promised"
+            ]
+          },
+          {
+            h: "Restore testing and verification",
+            p: ["An untested backup is not a backup. We regularly verify that restore actually works, not just that the job runs without error."],
+            list: [
+              "Scheduled restore tests, with automatic verification of copies",
+              "Integrity checking of the data in the backup",
+              "Monthly reports on job and test status",
+              "Immediate alerting on a failed job"
+            ]
+          },
+          {
+            h: "Isolation and backup security",
+            p: ["The backup itself is a target. We isolate and secure it, so an attack cannot encrypt your backup copies too."],
+            list: [
+              "Repository isolated from the production network",
+              "MFA and restricted access on the backup console",
+              "Monitoring of unusual activity on the repository",
+              "Backup and disaster recovery aligned with NIS2 Article 21 (continuity)"
+            ]
+          }
+        ]
+      },
       closingTitle: "Don't leave your company's data to luck",
       closingText: "We'll give you an assessment and a backup and disaster recovery proposal with a fixed cost. The first consultation is free.",
       closingCta: "Request an assessment"
