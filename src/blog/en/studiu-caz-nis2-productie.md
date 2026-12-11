@@ -56,6 +56,7 @@ We applied a hardening baseline through Intune policies, including:
 
 - **VLAN segmentation** on FortiGate: separate zones for offices, production/OT, servers, management and IoT devices.
 - **Per-zone firewall policies** with least privilege between segments, stopping lateral movement.
+- **802.1X network access control** with certificate-based RADIUS authentication (EAP-TLS), so only authorized devices connect — not anyone who has the Wi-Fi password.
 - Secure site-to-site access via **IPsec VPN**.
 
 ### Detection, response and governance

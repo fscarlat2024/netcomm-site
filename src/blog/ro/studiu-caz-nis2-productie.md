@@ -56,6 +56,7 @@ Am aplicat un baseline de hardening prin politici Intune, printre care:
 
 - **Segmentare pe VLAN-uri** pe FortiGate: zone separate pentru birouri, producție/OT, servere, management și dispozitive IoT.
 - **Politici de firewall per-zonă** cu principiul privilegiului minim între segmente, oprind mișcarea laterală.
+- **Control al accesului la rețea prin 802.1X** cu autentificare RADIUS pe certificat (EAP-TLS), ca doar dispozitivele autorizate să se conecteze — nu oricine are parola de Wi-Fi.
 - Acces securizat între sedii prin **VPN IPsec**.
 
 ### Detecție, răspuns și guvernanță

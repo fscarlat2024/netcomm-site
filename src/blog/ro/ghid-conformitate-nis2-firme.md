@@ -86,6 +86,7 @@ Aici se pierd cele mai multe firme la un atac de ransomware. Minimul tehnic:
 ### (j) Autentificare multifactor și comunicații securizate
 
 - **MFA rezistent la phishing** pe toate conturile, în special pe cele privilegiate și pe accesul extern. [MFA blochează majoritatea atacurilor bazate pe credențiale](/blog/ce-este-mfa-autentificare-multi-factor/) — este cel mai bun raport cost/beneficiu din tot programul.
+- **Control al accesului la rețea (802.1X)** cu autentificare RADIUS pe certificat (EAP-TLS), nu doar parole de Wi-Fi partajate — fiecare dispozitiv se autentifică individual, cu un certificat care nu poate fi furat prin phishing. Vedeți [de ce merită autentificarea cu server RADIUS](/blog/autentificare-radius-beneficii/).
 - Reguli ASR în Microsoft Defender care blochează vectorii comuni de execuție — vedeți [ce sunt regulile ASR și cum le activați](/blog/reguli-asr-microsoft-defender/).
 - Segmentare de rețea cu politici per-zonă, nu o rețea plată. [Segmentarea pe FortiGate cu VLAN-uri și politici](/blog/segmentare-fortigate-vlan-politici/) oprește mișcarea laterală în caz de compromitere.
 

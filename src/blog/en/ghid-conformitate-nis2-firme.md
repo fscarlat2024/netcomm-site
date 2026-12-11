@@ -86,6 +86,7 @@ This is where most companies fail during a ransomware attack. The technical mini
 ### (j) Multi-factor authentication and secure communications
 
 - **Phishing-resistant MFA** on all accounts, especially privileged ones and external access. [MFA blocks the majority of credential-based attacks](/en/blog/ce-este-mfa-autentificare-multi-factor/) — it is the best cost/benefit ratio in the whole program.
+- **Network access control (802.1X)** with certificate-based RADIUS authentication (EAP-TLS), not just shared Wi-Fi passwords — each device authenticates individually, with a certificate that cannot be stolen by phishing. See [why RADIUS server authentication is worth it](/en/blog/autentificare-radius-beneficii/).
 - ASR rules in Microsoft Defender that block common execution vectors — see [what ASR rules are and how to enable them](/en/blog/reguli-asr-microsoft-defender/).
 - Network segmentation with per-zone policies, not a flat network. [Segmentation on FortiGate with VLANs and policies](/en/blog/segmentare-fortigate-vlan-politici/) stops lateral movement in case of compromise.
 
