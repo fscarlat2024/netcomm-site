@@ -55,6 +55,7 @@ module.exports = {
         lead: "Externalizarea IT înseamnă instrumente, procese și controale concrete. Mai jos, ce rulează efectiv în spate.",
         blocks: [
           {
+            ic: "eye",
             h: "Monitorizare și administrare (RMM)",
             p: ["Fiecare stație și server rulează un agent de administrare (RMM) prin care monitorizăm starea, aplicăm patch-uri și intervenim remote, fără să întrerupem utilizatorul."],
             list: [
@@ -65,6 +66,7 @@ module.exports = {
             ]
           },
           {
+            ic: "phone",
             h: "Helpdesk și ticketing cu SLA",
             p: ["Suportul nu e la noroc: fiecare solicitare devine un tichet cu prioritate și timp de răspuns garantat, cu escaladare clară când e nevoie."],
             list: [
@@ -75,6 +77,7 @@ module.exports = {
             ]
           },
           {
+            ic: "network",
             h: "Rețea și infrastructură Fortinet",
             p: ["Administrăm rețeaua ca un întreg, nu dispozitive izolate: FortiGate, FortiSwitch și FortiAP configurate, segmentate și întreținute, cu vizibilitate centralizată."],
             list: [
@@ -85,6 +88,7 @@ module.exports = {
             ]
           },
           {
+            ic: "shield",
             h: "Securitate cibernetică gestionată",
             p: ["Securitatea e inclusă în contract, pe straturi: endpoint, identitate și email, cu monitorizare și răspuns la incidente — fără să aveți nevoie de un SOC propriu."],
             list: [
@@ -95,6 +99,7 @@ module.exports = {
             ]
           },
           {
+            ic: "continuity",
             h: "Backup și continuitate",
             p: ["Ultima linie de apărare: backup imutabil, testat, după regula 3-2-1, inclusiv pentru datele din Microsoft 365, cu obiective de recuperare agreate."],
             list: [
@@ -105,6 +110,7 @@ module.exports = {
             ]
           },
           {
+            ic: "report",
             h: "Documentație, guvernanță și NIS2",
             p: ["Administrarea nu stă în capul unui singur om. Documentăm infrastructura și procesele, cu rapoarte lunare și măsuri aliniate la NIS2 Art. 21."],
             list: [
@@ -174,6 +180,7 @@ module.exports = {
         lead: "IT outsourcing means concrete tools, processes and controls. Here is what actually runs behind the scenes.",
         blocks: [
           {
+            ic: "eye",
             h: "Monitoring and management (RMM)",
             p: ["Every workstation and server runs a management agent (RMM) through which we monitor health, apply patches and intervene remotely, without interrupting the user."],
             list: [
@@ -184,6 +191,7 @@ module.exports = {
             ]
           },
           {
+            ic: "phone",
             h: "Helpdesk and ticketing with SLA",
             p: ["Support is not left to chance: every request becomes a ticket with a priority and a guaranteed response time, with clear escalation when needed."],
             list: [
@@ -194,6 +202,7 @@ module.exports = {
             ]
           },
           {
+            ic: "network",
             h: "Network and Fortinet infrastructure",
             p: ["We manage the network as a whole, not isolated devices: FortiGate, FortiSwitch and FortiAP configured, segmented and maintained, with centralized visibility."],
             list: [
@@ -204,6 +213,7 @@ module.exports = {
             ]
           },
           {
+            ic: "shield",
             h: "Managed cybersecurity",
             p: ["Security is included in the contract, in layers: endpoint, identity and email, with monitoring and incident response — without needing a SOC of your own."],
             list: [
@@ -214,6 +224,7 @@ module.exports = {
             ]
           },
           {
+            ic: "continuity",
             h: "Backup and continuity",
             p: ["The last line of defense: immutable, tested backup following the 3-2-1 rule, including for Microsoft 365 data, with agreed recovery objectives."],
             list: [
@@ -224,6 +235,7 @@ module.exports = {
             ]
           },
           {
+            ic: "report",
             h: "Documentation, governance and NIS2",
             p: ["Management does not live in one person's head. We document the infrastructure and the processes, with monthly reports and measures aligned with NIS2 Article 21."],
             list: [
@@ -290,6 +302,7 @@ module.exports = {
         lead: "Diferența dintre un tenant pe setări implicite și unul configurat corect stă în detalii. Mai jos, ce implementăm concret.",
         blocks: [
           {
+            ic: "key",
             h: "Identitate și acces (Entra ID)",
             p: ["Identitatea e noul perimetru. Configurăm autentificarea și accesul astfel încât o parolă compromisă să nu însemne acces în tenant."],
             list: [
@@ -301,6 +314,7 @@ module.exports = {
             ]
           },
           {
+            ic: "mail",
             h: "Securitate email (Defender for Office 365)",
             p: ["Emailul e principala poartă de intrare. Securizăm Exchange Online dincolo de filtrul standard și autentificăm corect domeniul."],
             list: [
@@ -311,6 +325,7 @@ module.exports = {
             ]
           },
           {
+            ic: "shield",
             h: "Dispozitive și endpoint (Intune)",
             p: ["Legăm accesul de dispozitive conforme: doar un endpoint administrat și securizat ajunge la datele firmei."],
             list: [
@@ -321,6 +336,7 @@ module.exports = {
             ]
           },
           {
+            ic: "continuity",
             h: "Migrare fără downtime",
             p: ["Mutăm email și date în ferestre controlate, cu plan de backup, testare și rollback, ca utilizatorii să nu simtă întreruperi."],
             list: [
@@ -331,6 +347,7 @@ module.exports = {
             ]
           },
           {
+            ic: "collab",
             h: "Colaborare și guvernarea datelor",
             p: ["Teams, SharePoint și OneDrive aduc colaborare, dar și risc de partajare necontrolată. Le configurăm cu politici clare și, unde e cazul, cu protecția datelor din Purview."],
             list: [
@@ -341,6 +358,7 @@ module.exports = {
             ]
           },
           {
+            ic: "cloud",
             h: "Backup Microsoft 365",
             p: ["Microsoft garantează disponibilitatea serviciului, nu recuperarea datelor pe termen lung — coșul de reciclare ține doar 30–93 de zile. Adăugăm un backup M365 dedicat."],
             list: [
@@ -404,6 +422,7 @@ module.exports = {
         lead: "The difference between a tenant on defaults and one configured properly lies in the details. Here is what we implement concretely.",
         blocks: [
           {
+            ic: "key",
             h: "Identity and access (Entra ID)",
             p: ["Identity is the new perimeter. We configure authentication and access so that a compromised password does not mean access to the tenant."],
             list: [
@@ -415,6 +434,7 @@ module.exports = {
             ]
           },
           {
+            ic: "mail",
             h: "Email security (Defender for Office 365)",
             p: ["Email is the main entry point. We secure Exchange Online beyond the standard filter and authenticate the domain correctly."],
             list: [
@@ -425,6 +445,7 @@ module.exports = {
             ]
           },
           {
+            ic: "shield",
             h: "Devices and endpoint (Intune)",
             p: ["We tie access to compliant devices: only a managed, secured endpoint reaches company data."],
             list: [
@@ -435,6 +456,7 @@ module.exports = {
             ]
           },
           {
+            ic: "continuity",
             h: "Downtime-free migration",
             p: ["We move email and data in controlled windows, with a backup, testing and rollback plan, so users feel no interruption."],
             list: [
@@ -445,6 +467,7 @@ module.exports = {
             ]
           },
           {
+            ic: "collab",
             h: "Collaboration and data governance",
             p: ["Teams, SharePoint and OneDrive bring collaboration, but also the risk of uncontrolled sharing. We configure them with clear policies and, where needed, with Purview data protection."],
             list: [
@@ -455,6 +478,7 @@ module.exports = {
             ]
           },
           {
+            ic: "cloud",
             h: "Microsoft 365 backup",
             p: ["Microsoft guarantees service availability, not long-term data recovery — the recycle bin keeps it for only 30–93 days. We add a dedicated M365 backup."],
             list: [
@@ -527,6 +551,7 @@ module.exports = {
         lead: "Fiecare strat de protecție înseamnă controale și configurări specifice. Mai jos, ce punem efectiv în practică.",
         blocks: [
           {
+            ic: "shield",
             h: "Protecție endpoint (EDR/XDR)",
             p: ["Administrăm EDR pe stații și servere — Microsoft Defender for Endpoint sau Bitdefender GravityZone — cu detecție comportamentală, nu doar semnături. Politicile se aplică centralizat prin Microsoft Intune sau consola de management, nu manual per-dispozitiv."],
             list: [
@@ -538,6 +563,7 @@ module.exports = {
             ]
           },
           {
+            ic: "network",
             h: "Rețea și firewall Fortinet",
             p: ["Configurăm FortiGate cu segmentare pe VLAN-uri și politici per-zonă, ca o breșă pe un dispozitiv să nu se propage în toată rețeaua. Inspecția de trafic merge mult dincolo de un simplu router."],
             list: [
@@ -549,6 +575,7 @@ module.exports = {
             ]
           },
           {
+            ic: "key",
             h: "Identitate și control acces (Entra ID)",
             p: ["Compromiterea unei parole nu trebuie să însemne acces în sistem. Implementăm autentificare puternică și acces condiționat, cu principiul privilegiului minim."],
             list: [
@@ -560,6 +587,7 @@ module.exports = {
             ]
           },
           {
+            ic: "mail",
             h: "Securitate email și anti-phishing",
             p: ["Emailul rămâne principala poartă de intrare a atacatorilor. Securizăm Microsoft 365 cu Defender for Office 365 și cu autentificarea corectă a domeniului."],
             list: [
@@ -571,6 +599,7 @@ module.exports = {
             ]
           },
           {
+            ic: "eye",
             h: "Monitorizare, logare și răspuns la incidente",
             p: ["Fără vizibilitate nu există detecție — iar NIS2 cere notificarea unui incident semnificativ în 24 de ore. Centralizăm logurile, le corelăm și le monitorizăm, cu alertare și un plan de răspuns.", "Pe infrastructură Fortinet folosim FortiAnalyzer pentru agregarea și corelarea logurilor; acolo unde e nevoie, adăugăm un SIEM pentru corelare multi-sursă."],
             list: [
@@ -581,6 +610,7 @@ module.exports = {
             ]
           },
           {
+            ic: "security",
             h: "Audit, hardening și management vulnerabilități",
             p: ["Închidem găurile înainte să le găsească atacatorii, printr-un ciclu continuu de evaluare și remediere, aliniat la cerințele NIS2 Art. 21."],
             list: [
@@ -651,6 +681,7 @@ module.exports = {
         lead: "Each protection layer means specific controls and configuration. Here is what we actually put in place.",
         blocks: [
           {
+            ic: "shield",
             h: "Endpoint protection (EDR/XDR)",
             p: ["We manage EDR on workstations and servers — Microsoft Defender for Endpoint or Bitdefender GravityZone — with behavioral detection, not just signatures. Policies are applied centrally through Microsoft Intune or the management console, not by hand per device."],
             list: [
@@ -662,6 +693,7 @@ module.exports = {
             ]
           },
           {
+            ic: "network",
             h: "Network and Fortinet firewall",
             p: ["We configure FortiGate with VLAN segmentation and per-zone policies, so a breach on one device does not spread across the whole network. Traffic inspection goes far beyond a simple router."],
             list: [
@@ -673,6 +705,7 @@ module.exports = {
             ]
           },
           {
+            ic: "key",
             h: "Identity and access control (Entra ID)",
             p: ["A compromised password must not mean access to your systems. We implement strong authentication and conditional access, with least privilege."],
             list: [
@@ -684,6 +717,7 @@ module.exports = {
             ]
           },
           {
+            ic: "mail",
             h: "Email security and anti-phishing",
             p: ["Email remains the main entry point for attackers. We secure Microsoft 365 with Defender for Office 365 and correct domain authentication."],
             list: [
@@ -695,6 +729,7 @@ module.exports = {
             ]
           },
           {
+            ic: "eye",
             h: "Monitoring, logging and incident response",
             p: ["Without visibility there is no detection — and NIS2 requires notifying a significant incident within 24 hours. We centralize, correlate and monitor logs, with alerting and a response plan.", "On Fortinet infrastructure we use FortiAnalyzer to aggregate and correlate logs; where needed, we add a SIEM for multi-source correlation."],
             list: [
@@ -705,6 +740,7 @@ module.exports = {
             ]
           },
           {
+            ic: "security",
             h: "Audit, hardening and vulnerability management",
             p: ["We close the gaps before attackers find them, through a continuous cycle of assessment and remediation, aligned with NIS2 Article 21."],
             list: [
@@ -778,6 +814,7 @@ module.exports = {
         lead: "O soluție de backup corectă înseamnă arhitectură, imutabilitate și testare. Mai jos, ce implementăm concret.",
         blocks: [
           {
+            ic: "lock",
             h: "Backup imutabil (WORM)",
             p: ["Copia imutabilă nu poate fi ștearsă sau criptată pe perioada de retenție — nici de un cont de administrator compromis. E apărarea decisivă, pentru că ransomware-ul șterge de obicei întâi copiile de siguranță."],
             list: [
@@ -788,6 +825,7 @@ module.exports = {
             ]
           },
           {
+            ic: "server",
             h: "Regula 3-2-1: local și cloud",
             p: ["Trei copii, pe două tipuri de suport, una off-site. Combinăm un NAS imutabil local pentru restaurare rapidă cu o copie în cloud pentru dezastru fizic — incendiu, furt, defecțiune."],
             list: [
@@ -798,6 +836,7 @@ module.exports = {
             ]
           },
           {
+            ic: "cloud",
             h: "Backup Microsoft 365",
             p: ["Microsoft garantează disponibilitatea serviciului, nu recuperarea datelor dumneavoastră pe termen lung — coșul de reciclare ține doar 30–93 de zile. Acoperim golul cu un backup M365 dedicat."],
             list: [
@@ -808,6 +847,7 @@ module.exports = {
             ]
           },
           {
+            ic: "continuity",
             h: "Disaster recovery (RPO/RTO)",
             p: ["Proiectăm recuperarea în jurul a două obiective: cât vă permiteți să pierdeți (RPO) și cât de repede trebuie să reveniți (RTO). Apoi alegem tehnologia care le atinge."],
             list: [
@@ -818,6 +858,7 @@ module.exports = {
             ]
           },
           {
+            ic: "check",
             h: "Testare și verificare restore",
             p: ["Un backup netestat nu e un backup. Verificăm periodic că restaurarea chiar funcționează, nu doar că job-ul rulează fără eroare."],
             list: [
@@ -828,6 +869,7 @@ module.exports = {
             ]
           },
           {
+            ic: "shield",
             h: "Izolare și securitatea backup-ului",
             p: ["Backup-ul în sine este o țintă. Îl izolăm și îl securizăm, ca un atac să nu vă cripteze inclusiv copiile de siguranță."],
             list: [
@@ -897,6 +939,7 @@ module.exports = {
         lead: "A proper backup solution means architecture, immutability and testing. Here is what we implement concretely.",
         blocks: [
           {
+            ic: "lock",
             h: "Immutable backup (WORM)",
             p: ["An immutable copy cannot be deleted or encrypted during the retention period — not even by a compromised admin account. It is the decisive defense, because ransomware usually deletes the backups first."],
             list: [
@@ -907,6 +950,7 @@ module.exports = {
             ]
           },
           {
+            ic: "server",
             h: "The 3-2-1 rule: local and cloud",
             p: ["Three copies, on two media types, one off-site. We combine a local immutable NAS for fast restore with a cloud copy for physical disaster — fire, theft, failure."],
             list: [
@@ -917,6 +961,7 @@ module.exports = {
             ]
           },
           {
+            ic: "cloud",
             h: "Microsoft 365 backup",
             p: ["Microsoft guarantees service availability, not long-term recovery of your data — the recycle bin keeps it for only 30–93 days. We cover the gap with a dedicated M365 backup."],
             list: [
@@ -927,6 +972,7 @@ module.exports = {
             ]
           },
           {
+            ic: "continuity",
             h: "Disaster recovery (RPO/RTO)",
             p: ["We design recovery around two objectives: how much you can afford to lose (RPO) and how fast you must recover (RTO). Then we pick the technology that meets them."],
             list: [
@@ -937,6 +983,7 @@ module.exports = {
             ]
           },
           {
+            ic: "check",
             h: "Restore testing and verification",
             p: ["An untested backup is not a backup. We regularly verify that restore actually works, not just that the job runs without error."],
             list: [
@@ -947,6 +994,7 @@ module.exports = {
             ]
           },
           {
+            ic: "shield",
             h: "Isolation and backup security",
             p: ["The backup itself is a target. We isolate and secure it, so an attack cannot encrypt your backup copies too."],
             list: [

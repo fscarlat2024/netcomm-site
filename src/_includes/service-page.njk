@@ -91,17 +91,21 @@
 <section class="section" id="tehnic">
   <div class="wrap">
     <div class="head reveal">
+      <span class="eyebrow">{{ s.tech.eyebrow or s.eyebrow }}</span>
       <h2>{{ s.tech.title }}</h2>
       <p class="sub">{{ s.tech.lead }}</p>
     </div>
     <div class="svc-tech reveal">
       {% for b in s.tech.blocks %}
       <article class="svc-tech-block">
-        <h3>{{ b.h }}</h3>
+        <div class="svc-tech-head">
+          {% if b.ic %}<span class="svc-tech-ic">{{ icon(b.ic) }}</span>{% endif %}
+          <h3>{{ b.h }}</h3>
+        </div>
         {% for para in b.p %}<p>{{ para }}</p>{% endfor %}
         {% if b.list %}
         <ul class="svc-tech-list">
-          {% for li in b.list %}<li>{{ li }}</li>{% endfor %}
+          {% for li in b.list %}<li>{{ icon("check") }}<span>{{ li }}</span></li>{% endfor %}
         </ul>
         {% endif %}
       </article>
